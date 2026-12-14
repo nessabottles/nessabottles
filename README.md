@@ -15,8 +15,11 @@
 
 **Status:** Pre-orders are open at [nessabottles.com](https://www.nessabottles.com) while manufacturing and safety testing are finalized.
 
-## 💡 The story
-Nessa Bottles was created by a dad who noticed his little ones struggling to hold traditional baby bottles. Jon designed it himself and refined it through many prototypes.
+## 💡 The problem it solves
+Jon's little ones struggled to hold traditional baby bottles. Nessa's dumbbell shape narrows in the middle so tiny hands have natural hold points, which helps babies who are beginning to hold their own bottle. Cleaning was the other pain point: the removable bottom opens so parents can reach every surface inside and clean from both ends.
+
+## 🛠️ Design and prototyping with CAD
+Nessa Bottles was created by a dad who noticed his little ones struggling to hold traditional baby bottles. Jon designed it himself and refined it through many prototypes. The work lives in CAD: 3D models and drawings of the bottle, nipple, and caps are checked for fit, and the same files are used to prepare manufacturing drawings and retail packaging. Jon's Grok Bots for CAD help with this design, fit-checking, and packaging work.
 
 ## 📜 Designed, drawn, and patented by the founder
 - Jon designed the bottle and made the **CAD files** and the **patent drawings** himself.
@@ -26,8 +29,11 @@ Nessa Bottles was created by a dad who noticed his little ones struggling to hol
 ## 🤖 Built with Grok
 Nessa runs lean, with AI agents in place of a big team. Jon uses Grok Bots for:
 - **CAD:** Product design, prototypes, 3D models, and drawings for manufacturing
-- **Patents and trademarks:** Preparing and managing IP filings
+- **Patents and trademarks:** Preparing patent drawings from the CAD models, drafting filing documents, tracking filing status and deadlines, and handling trademark work
 - **E-commerce:** The Shopify store, plus marketing and customer support
+
+## 🗺️ What's next
+Finish manufacturing and safety testing, then launch and ship pre-orders.
 
 ## 👤 About the founder
 Jon Shilalis is a solo founder who builds with AI instead of a traditional team, running more than a dozen Grok Bots across his businesses. He is also the founder of **[DISCpute](https://www.discpute.com)**, an AI mediator that helps couples and co-parents work through arguments, available on Google Play, the Apple App Store, and the web ([DISCpute GitHub profile](https://github.com/discpute-ctrl)). He has 20+ years in real estate and teaches business owners how to use AI.
